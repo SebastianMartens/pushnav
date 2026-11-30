@@ -8,8 +8,6 @@
 > - **Frame rate and pixel binning.** The camera protocol and the UI are extended so you can set the frame rate and pixel binning in the app, alongside the existing exposure time and gain. See [Camera controls](docs/camera-controls.md).
 > - **3D-print files for my camera.** A mount that holds the IDS camera on the telescope's finder shoe, next to the existing finder: [`hardware/3d_models_IDS_cam_mount/`](hardware/3d_models_IDS_cam_mount/).
 >
-> <img width="600" alt="IDS camera on its 3D-printed mount on the telescope" src="hardware/3d_models_IDS_cam_mount/IMG_20261117_214754674%20(Klein).jpg" />
->
 > Everything below this box is the upstream README, unchanged.
 
 # PushNav
