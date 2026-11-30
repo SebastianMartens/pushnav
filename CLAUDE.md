@@ -187,6 +187,7 @@ hardware/                       # 3D-printable mechanical designs (OpenSCAD)
     camera_base.scad            # spare for the camera module's white base
     vendor/                     # threads.scad (CC0), YAPP_Box (MIT)
     stls/                       # pre-built STL files ready for printing
+  3d_models_IDS_cam_mount/      # fork: IDS uEye USB 3 CP plate + finder-shoe rail (CadQuery adapter.py, STEP/STL/3MF, photos)
 marketing/                      # app branding assets (logo, in-app title)
 linux/                          # Linux desktop integration (pushnav.desktop)
 packaging/headless/             # pushnav-headless .deb: launcher, systemd unit, debian/ maintainer scripts,

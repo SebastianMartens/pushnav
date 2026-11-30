@@ -1,3 +1,17 @@
+> ## About this fork
+>
+> **Thank you** to [meridianfield](https://github.com/meridianfield), the author of [PushNav](https://github.com/meridianfield/pushnav). This app is exactly what I was looking for to operate my Dobsonian Newtonian telescope (Orion SkyQuest XT10). I forked it only to add the features my setup strictly needs.
+>
+> What differs from upstream:
+>
+> - **Camera server for IDS industrial cameras.** A new, alternative camera server for Windows (C#/.NET, [`camera/windows-dotnet/`](camera/windows-dotnet/)) handles IDS uEye cameras and their particular behaviour. The original camera servers, and as much of the upstream code as possible, are kept unchanged, so the fork stays compatible with the original work. See [IDS uEye cameras](docs/hardware.md#ids-ueye-cameras-windows-optional).
+> - **Frame rate and pixel binning.** The camera protocol and the UI are extended so you can set the frame rate and pixel binning in the app, alongside the existing exposure time and gain. See [Camera controls](docs/camera-controls.md).
+> - **3D-print files for my camera.** A mount that holds the IDS camera on the telescope's finder shoe, next to the existing finder: [`hardware/3d_models_IDS_cam_mount/`](hardware/3d_models_IDS_cam_mount/).
+>
+> <img width="600" alt="IDS camera on its 3D-printed mount on the telescope" src="hardware/3d_models_IDS_cam_mount/IMG_20261117_214754674%20(Klein).jpg" />
+>
+> Everything below this box is the upstream README, unchanged.
+
 # PushNav
 
 **A cross-platform plate-solving push-to system for manual telescopes.** Add push-to navigation to a manual scope for about **$50** in hardware you can order today.
