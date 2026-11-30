@@ -67,7 +67,7 @@ PushNav also works with **IDS uEye** industrial cameras on Windows. The model it
 2. The C# camera server, `camera_server_dotnet.exe`. It is the default camera server on Windows. A source checkout builds it with `camera\windows-dotnet\build.bat` (.NET 10 SDK and the MSVC linker).
 3. Close other programs that use the camera (for example *uEye Cockpit*): only one program can open it at a time.
 
-**Licensing: IDS software is not part of PushNav.** The IDS driver and the uEye runtime are proprietary software of IDS Imaging Development Systems. PushNav does not contain, bundle or redistribute any IDS file. The camera server loads `ueye_api_64.dll` only at run time and only when the IDS Software Suite has put it on your machine; without it the IDS support is simply not available and everything else works as before. The API declarations in PushNav's C# code are written by PushNav and released under the same GPL-3.0-or-later licence as the rest of the project.
+**Licensing: IDS software is not part of PushNav.** The IDS driver and the uEye runtime are proprietary software of IDS Imaging Development Systems. PushNav does not contain, bundle or redistribute any IDS software. The camera server loads `ueye_api_64.dll` only at run time and only when the IDS Software Suite has put it on your machine; without it the IDS support is simply not available and everything else works as before. The API declarations in PushNav's C# code are written by PushNav and released under the same GPL-3.0-or-later licence as the rest of the project.
 
 **How it behaves**
 
